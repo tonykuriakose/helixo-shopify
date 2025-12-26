@@ -1,0 +1,22 @@
+
+{% schema %}
+{
+  "name": "Countdown Timer",
+  "target": "section",
+  "stylesheet": "countdown-widget.css",
+  "javascript": "countdown-widget.js",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Hurry Up!"
+    }
+  ]
+}
+{% endschema %}
+
+<div class="helixo-countdown-app" data-shop="{{ shop.permanent_domain }}" data-product-id="{{ product.id }}">
+    <!-- Preact app will be mounted here -->
+    <div id="helixo-countdown-root">Loading Offer...</div>
+</div>
